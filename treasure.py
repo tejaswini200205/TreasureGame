@@ -41,4 +41,4 @@ if (direction == "right"):
     else:
         print("You get attacked by an angry trout. Game Over !")
 else:
-    print("Game Over!")
+    print("Game Over!!!")
